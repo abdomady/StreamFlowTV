@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Android TV launcher banner: 320x180dp safe artwork. -->
+    <item>
+        <shape android:shape="rectangle">
+            <size
+                android:width="320dp"
+                android:height="180dp" />
+            <solid android:color="#0F172A" />
+        </shape>
+    </item>
+
+    <item
+        android:gravity="center"
+        android:width="96dp"
+        android:height="96dp"
+        android:drawable="@drawable/ic_launcher_foreground" />
+
+    <item android:bottom="20dp" android:gravity="bottom|center_horizontal">
+        <shape android:shape="rectangle">
+            <size
+                android:width="180dp"
+                android:height="28dp" />
+            <corners android:radius="14dp" />
+            <solid android:color="#1E88E5" />
+        </shape>
+    </item>
+</layer-list>

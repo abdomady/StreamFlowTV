@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Used by FileProvider for future in-app OTA APK updates. -->
+    <cache-path
+        name="apk_updates_cache"
+        path="updates/" />
+    <files-path
+        name="apk_updates_files"
+        path="updates/" />
+    <external-cache-path
+        name="apk_updates_external_cache"
+        path="updates/" />
+</paths>
